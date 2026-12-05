@@ -1,11 +1,11 @@
+
 pandas
 numpy
 matplotlib
 seaborn
 scikit-learn
 nltk
-gensim
+gensim==4.4.0
 joblib
 streamlit
 scipy
-gensim==4.4.0
