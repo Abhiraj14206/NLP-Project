@@ -8,3 +8,4 @@ gensim
 joblib
 streamlit
 scipy
+gensim==4.4.0
