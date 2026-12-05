@@ -2,7 +2,8 @@
 ## Fashion Review Analytics: From Raw Text to Streamlit App
 
 This project predicts whether a customer recommends a fashion product based on review text. It supports a quality/returns team by flagging potentially unhappy customers.
-
+### Explanation Video
+https://drive.google.com/drive/folders/192OdkKuCllaQhDnX6M_1iLm-Bha0ySEa?usp=sharing
 ### Dataset
 Women's E-Commerce Clothing Reviews: https://www.kaggle.com/datasets/nicapotato/womens-ecommerce-clothing-reviews
 
